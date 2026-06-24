@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-stroke-white {
+    -webkit-text-stroke: 1px #ffffff;
+  }
+  .text-stroke-orange {
+    -webkit-text-stroke: 1px #f97316;
+  }
+}
+
+body {
+  background-color: #0d0d0d;
+}

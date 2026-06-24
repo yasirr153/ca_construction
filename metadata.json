@@ -1,0 +1,6 @@
+{
+  "name": "CA Construction",
+  "description": "Premium Southern California general contractor specializing in luxury residential, commercial construction, and disaster restoration since 1990.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
